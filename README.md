@@ -1,14 +1,14 @@
-# Pokémon Discord Bot
+# Pokemon Discord Bot
 
-A JavaScript Discord bot demo built with discord.js and Pokémon data lookup commands.
+A JavaScript Discord bot demo built with discord.js and Pokemon data lookup commands.
 
 ## Commands
 
-- `/pokemon <name>` - look up a Pokémon
-- `/compare <pokemon1> <pokemon2>` - compare two Pokémon
+- `/pokemon <name>` - look up a Pokemon
+- `/compare <pokemon1> <pokemon2>` - compare two Pokemon
 - `/ability <name>` - look up an ability
 - `/typesearch <type> <generation>` - search by type and generation
-- `/moves <pokemon> <limit>` - list moves for a Pokémon
+- `/moves <pokemon> <limit>` - list moves for a Pokemon
 
 ## Run locally
 
