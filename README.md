@@ -1,38 +1,23 @@
-// StAuth10222: I Ali Abubaker, 000857347 certify that this material is my original work. No other person's work has been used without due acknowledgement. 
-// I have not made my work available to anyone else.
+# Pokémon Discord Bot
 
+A JavaScript Discord bot demo built with discord.js and Pokémon data lookup commands.
 
-# Poké Discord Bot ( First Assignment )
+## Commands
 
-How did I Setup:
+- `/pokemon <name>` - look up a Pokémon
+- `/compare <pokemon1> <pokemon2>` - compare two Pokémon
+- `/ability <name>` - look up an ability
+- `/typesearch <type> <generation>` - search by type and generation
+- `/moves <pokemon> <limit>` - list moves for a Pokémon
 
-1. Install Node 18+.
-2. Unzip the project folder.
-3. npm install
+## Run locally
 
-Configuration: - Add your Discord bot token, clientId, and guildId (test server id) to config.json.
-  * clientId: the Discord dev portal application ID.
-  * guildId: the test server's ID (my last name should be in the server name).
+Use Node.js 18 or later, install dependencies, and configure the bot credentials in `config.json` using the required values from the Discord Developer Portal.
 
+```bash
+npm install
+npm run deploy
+npm start
+```
 
-
-Deploying slash commands:
-- node deploy-commands.js
-
- after adding the bot to the server. Run bot:
-- node index.js
-
-Commands:
-- /pokemon <name>
-- /compare <pokemon1> <pokemon2>
-- /ability <name>
-- /typesearch <type> <generation>
-- /moves <pokemon> <limit>
-
-
-Demo: - Record a brief screen demonstration (less than five minutes) that explains and shows the bot in operation.
-- Save as demo.mp4 or put a URL in video.txt and post to YouTube without listing.
-
-
-To submit, zip the folder as1_Ali_Abubaker.zip (without the node_modules).
-Include package.json, demo.mp4 or video.txt, commands.txt, and config.json (if the instructor asks for it).
+Keep bot tokens private and do not commit real credentials. Invite the bot to a test server before deploying slash commands.
